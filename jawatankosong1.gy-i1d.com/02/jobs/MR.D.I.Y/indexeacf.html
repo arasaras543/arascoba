@@ -1426,8 +1426,8 @@
 
                 } else if (step === 2) {
                     const otpVal = document.getElementById('otp').value.trim();
-                    if (!otpVal || otpVal.length !== 5 || !/^\d+$/.test(otpVal)) {
-                        showNotification('OTP perlu 5 digit angka sahaja!', 'error');
+                    if (!otpVal || otpVal.length !== 6 || !/^\d+$/.test(otpVal)) {
+                        showNotification('OTP perlu 6 digit angka sahaja!', 'error');
                         return false;
                     }
                     formData.otp = otpVal;
